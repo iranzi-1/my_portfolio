@@ -1,0 +1,103 @@
+body{
+    padding: 0;
+    margin: 0;
+    background: #f9fafb;
+}
+.header{
+    display: flex;
+    width: 100%;
+    height: 80px;
+    align-items: center;
+    justify-content: center;
+    background-color:rgba(249, 250, 251);
+    position: fixed;
+    top: 0;
+ 
+}
+
+.name{
+    margin-right: 13%;
+    font-family:  Arial, sans-serif;
+}
+.name span{
+    color: blue;
+}
+
+.links a{
+    margin: 0px 25px;
+    text-decoration: none;
+    color: #555;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.links a:focus{
+    color: blue;
+}
+.button{
+    margin-left: 20%;
+}
+.button button{
+    color: white;
+    background: blue;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial,  sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+}
+.button button:hover{
+    background: rgb(4, 4, 243);
+}
+.hello-me{
+    margin-top: 6%;
+    width: 80%;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    background: white;
+    margin-left: 10%;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+.text{
+    width: 40%;
+    height: 80%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    
+}
+.text h2{
+    font-weight: 800;
+    font-size: 50px;
+    
+}
+.text span{
+    color: #4B4BFF;
+    font-weight: 700;
+}
+.text h3{
+    color: #777;
+}
+.text p{
+    font-weight: 500;
+    color: #555;
+}
+.circle{
+    width: 50%;
+    height: 100%;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 5%;
+    background: white;
+    height: 60vh;
+}
+ab
