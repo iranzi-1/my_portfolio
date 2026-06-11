@@ -93,11 +93,52 @@ body{
     height: 100%;
 }
 .about{
-    display: flex;
-    justify-content: center;
     width: 100%;
     margin-top: 5%;
     background: white;
     height: 60vh;
 }
-ab
+.about-head{
+    width: 80%;
+    height: 80px;
+    margin-left: 10%;
+}
+.about-head h4,h5{
+    font-family:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif ;
+
+}
+.about h4{
+    color:blue;
+    font-family:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif ;
+    
+}
+.desc-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+.desc{
+    width: 35%;
+    margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+    height: 50vh;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px 0 rgba(2, 2, 2, 0.2);
+    background:#F9FAFB;
+}
+.desc p{
+    margin-left: 8%;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 500;
+    color: #555;
+}
+.desc span{
+    margin-left: 8%;
+
+    margin-top: 10%;
+    font-family: "Inter",-apple-sytem,BlinkMacSystemFont,"Segoe Ui",sans-serif;
+    color: #888;
+
+    
+}
